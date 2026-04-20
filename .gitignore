@@ -1,1 +1,4 @@
 *.class
+fix-jenkins-truststore.ps1
+start-jenkins.ps1
+jenkins-configs/
